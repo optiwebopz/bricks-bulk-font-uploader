@@ -1,0 +1,40 @@
+/* BBFU v2.3 */
+#bbfu-btn,#bbfu-scan-btn{text-decoration:none!important;cursor:pointer}
+#bbfu-btn{background:#0073aa!important;color:#fff!important;border-color:#0073aa!important;font-weight:600!important}
+#bbfu-btn:hover,#bbfu-btn.on{background:#135e96!important;border-color:#135e96!important}
+#bbfu-scan-btn{background:#8e44ad!important;color:#fff!important;border-color:#8e44ad!important;font-weight:600!important}
+#bbfu-scan-btn:hover,#bbfu-scan-btn.on{background:#7d3c98!important;border-color:#7d3c98!important}
+.bbfu-panel{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:16px 20px;margin:12px 0 16px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.bbfu-info{background:#f0f6fc;border:1px solid #c5d5e6;border-left:4px solid #2271b1;border-radius:3px;padding:8px 14px;margin-bottom:14px;font-size:13px}
+.bbfu-info code{background:#dce5ef;padding:1px 5px;border-radius:3px;font-size:11px}
+.bbfu-drop{border:2px dashed #c3c4c7;border-radius:6px;padding:24px;text-align:center;cursor:pointer;transition:.15s;background:#fafafa}
+.bbfu-drop:hover,.bbfu-drop.on{border-color:#2271b1;background:#f0f6fc}
+.bbfu-drop .dashicons{font-size:32px;width:32px;height:32px;color:#2271b1}
+.bbfu-drop p{margin:4px 0 0}
+.bbfu-drop .sub{font-size:12px;color:#757575}
+.bbfu-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:13px}
+.bbfu-badge{background:#2271b1;color:#fff;border-radius:10px;padding:0 7px;font-size:11px;font-weight:600;margin-left:3px}
+.bbfu-fi{display:flex;align-items:center;gap:6px;padding:3px 8px;background:#f6f7f7;border-radius:3px;margin-bottom:2px;font-size:12px}
+.bbfu-fi .n{flex:1;font-family:Consolas,monospace;font-size:12px}
+.bbfu-fi .s{color:#a0a5aa;font-size:11px}
+.bbfu-fi .x{cursor:pointer;color:#b32d2e;background:none;border:none;padding:0}
+.bbfu-fi .reg{color:#00a32a;font-size:11px;font-weight:600}
+.bbfu-fi .unreg{color:#d63638;font-size:11px;font-weight:600}
+.bbfu-ctr{text-align:center;margin-top:10px}
+.bbfu-ctr.sub{font-size:12px;color:#646970}
+.bbfu-fg{background:#f6f7f7;border:1px solid #e0e0e0;border-radius:4px;padding:10px 12px;margin-bottom:8px}
+.bbfu-fh{display:flex;align-items:center;gap:8px;margin-bottom:6px;padding-bottom:4px;border-bottom:1px solid #dcdcde}
+.bbfu-fh input{font-size:13px;font-weight:600;padding:2px 6px;border:1px solid #c3c4c7;border-radius:3px;width:220px}
+.bbfu-fb{background:#646970;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;font-weight:600}
+.bbfu-vr{display:grid;grid-template-columns:150px 90px 1fr 26px;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid #eee;font-size:12px}
+.bbfu-vr:last-child{border-bottom:none}
+.bbfu-vr select{padding:2px 4px;font-size:12px;border:1px solid #c3c4c7;border-radius:3px}
+.bbfu-ft{display:inline-block;padding:1px 5px;border-radius:2px;font-size:10px;font-weight:700;text-transform:uppercase;color:#fff;margin-right:2px}
+.bbfu-ft.woff2{background:#00a32a}.bbfu-ft.woff{background:#2271b1}.bbfu-ft.ttf{background:#8e44ad}.bbfu-ft.otf{background:#d35400}.bbfu-ft.eot{background:#95a5a6}
+.bbfu-vd{background:none;border:none;cursor:pointer;color:#b32d2e;padding:0;font-size:14px}
+.bbfu-pbar{height:16px;background:#dcdcde;border-radius:8px;overflow:hidden;margin:8px 0}
+.bbfu-pfill{height:100%;background:linear-gradient(90deg,#2271b1,#135e96);border-radius:8px;transition:width .3s;width:0%}
+.bbfu-log{max-height:200px;overflow-y:auto;background:#1d2327;color:#50c878;padding:8px 10px;border-radius:4px;font-family:Consolas,monospace;font-size:11px;line-height:1.7}
+.bbfu-log .e{color:#ff6b6b}.bbfu-log .s{color:#50c878}
+.bbfu-ri{padding:5px 8px;background:#ecf7ed;border:1px solid #b8dab9;border-radius:3px;margin-bottom:3px;font-size:13px}
+.bbfu-ri.err{background:#fcf0f1;border-color:#f0c1c2}
